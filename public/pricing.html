@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pricing | RealAIID.com Identity Sovereignty</title>
+    <title>Pricing | REALAiiD.com Identity Sovereignty</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="Pricing | REALAiiD.com Identity Sovereignty">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/pricing">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pricing | REALAiiD.com Identity Sovereignty">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
     
     <style>
@@ -76,7 +88,7 @@
 <body>
 
     <header class="header">
-        <div class="logo"><img src="realaiid_commonwealth_logo_2026217.png" alt="RealAIID"></div>
+        <div class="logo"><img src="realaiid_commonwealth_logo_2026217.png" alt="REALAiiD"></div>
         <nav style="margin-left:auto; display:flex; gap:30px; font-weight: 600;">
             <a href="index.html" style="text-decoration:none; color:var(--text-strong);">Home</a>
             <a href="solutions.html" style="text-decoration:none; color:var(--text-strong);">Solutions</a>
@@ -134,8 +146,57 @@
     </main>
 
     <footer>
-        <p>© 2026 RealAIID.com | Philadelphia Mainframe Pricing | 1900 Market Street  UEI: <strong>H8YDYLEK6283</strong> • SAM.gov Registered</h1></p>
-    </footer>
+        <p>© 2026 REALAiiD.com | Philadelphia Mainframe Pricing | 1900 Market Street  UEI: <strong>H8YDYLEK6283</strong> • SAM.gov Registered</h1></p>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
 
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>

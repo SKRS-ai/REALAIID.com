@@ -4,6 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>$AII Economy | Compute & Value Settlement</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="$AII Economy | Compute &amp; Value Settlement">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/pillar-economy">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="$AII Economy | Compute &amp; Value Settlement">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <style>
@@ -48,14 +60,14 @@
             <!-- Populated by JS -->
         </div>
 
-        <!-- REALAiID Wallet Integration Framework -->
+        <!-- REALAiiD Wallet Integration Framework -->
         <div class="mt-32 relative">
             <div class="absolute inset-0 bg-gradient-to-b from-amber-900/10 to-transparent rounded-3xl pointer-events-none"></div>
             <div class="relative p-10 md:p-14 border border-slate-800 rounded-3xl bg-slate-900/40 backdrop-blur-sm">
                 
-                <h2 class="text-3xl font-bold text-white mb-4">REALAiID Wallet: Active Bridge Status</h2>
+                <h2 class="text-3xl font-bold text-white mb-4">REALAiiD Wallet: Active Bridge Status</h2>
                 <p class="text-slate-400 mb-12 max-w-4xl text-lg">
-                    When these economic bridges are loaded into your REALAiID wallet, your biological and robotic nodes transition from passive entities to dynamic economic actors. Here is the forensic utility unlocked by the $AII grid:
+                    When these economic bridges are loaded into your REALAiiD wallet, your biological and robotic nodes transition from passive entities to dynamic economic actors. Here is the forensic utility unlocked by the $AII grid:
                 </p>
 
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
@@ -127,7 +139,7 @@
                 <div>
                     <h4 class="text-slate-200 mb-5 border-b border-slate-800 pb-2">Human Nodes</h4>
                     <a href="prime-identity.html" class="footer-link">Prime Identity</a>
-                    <a href="passport.html" class="footer-link">REALAiID Passport</a>
+                    <a href="passport.html" class="footer-link">REALAiiD Passport</a>
                     <a href="product-vssn2.html" class="footer-link">VocalForge™</a>
                     <a href="product-likeness-shield.html" class="footer-link">Likeness Shield</a>
                     <a href="biomediaseal.html" class="footer-link">Bio Media Seal</a>
@@ -204,11 +216,12 @@
             </div>
 
             <div class="mt-16 pt-8 border-t border-slate-900 text-center flex flex-col items-center justify-center">
-                <p class="text-slate-600 text-[10px] tracking-widest mb-2">© 2026 SOLOMON KIN LLC // REALAiID BUREAU OF DIGITAL IDENTITY. ALL RIGHTS RESERVED. UEI: <strong>H8YDYLEK6283</strong> • SAM.gov Registered</h1></p>
+                <p class="text-slate-600 text-[10px] tracking-widest mb-2">© 2026 SOLOMON KIN LLC // REALAiiD BUREAU OF DIGITAL IDENTITY. ALL RIGHTS RESERVED. UEI: <strong>H8YDYLEK6283</strong> • SAM.gov Registered</h1></p>
                 <p class="text-slate-700 text-[9px] tracking-widest max-w-3xl">CRYPTOGRAPHIC PROOF OF EXISTENCE. UN-CLONABLE BIOMETRIC ROOT. MACHINE SETTLEMENT PARITY.</p>
             </div>
         </div>
-    </footer>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
 
     <script>
         // The 5 Economic Bridges based on your provided list
@@ -241,5 +254,53 @@
             grid.appendChild(cell);
         });
     </script>
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>
