@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="en" class="bg-black text-slate-300">
 <head>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="REALAiiD — Identity App">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/identity-app">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="REALAiiD — Identity App">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
+<title>REALAiiD — Identity App</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         .id-card-glow { box-shadow: 0 0 40px rgba(6, 182, 212, 0.15); }
@@ -13,7 +26,7 @@
 <body class="flex flex-col min-h-screen">
 
     <header class="p-8 border-b border-slate-800 flex justify-between items-center">
-        <div class="text-white font-black text-2xl font-mono tracking-tighter"><a href="index.html">REALAiID // BUREAU</a></div>
+        <div class="text-white font-black text-2xl font-mono tracking-tighter"><a href="index.html">REALAiiD // BUREAU</a></div>
         <nav class="space-x-8 text-[10px] uppercase tracking-widest text-slate-500">
             <a href="index.html" class="hover:text-cyan-400">Dashboard</a>
             <a href="identity-app.html" class="text-cyan-400 font-bold">Wallet</a>
@@ -41,7 +54,7 @@
             </div>
             <div class="bg-slate-900/50 p-6 border border-slate-800 rounded">
                 <h2 class="text-xs font-bold text-white uppercase tracking-widest mb-4">Ecosystem Utility</h2>
-                <p class="text-[11px] text-slate-500 leading-relaxed">By activating all 39 bridges, your REALAiID becomes a master forensic node. You cease to be a 'user' and become a **Sovereign Entity**. You can traverse international borders, authorize high-value fiscal contracts, and prove professional standing in real-time, all without ever revealing private metadata to third-party data silos.</p>
+                <p class="text-[11px] text-slate-500 leading-relaxed">By activating all 39 bridges, your REALAiiD becomes a master forensic node. You cease to be a 'user' and become a **Sovereign Entity**. You can traverse international borders, authorize high-value fiscal contracts, and prove professional standing in real-time, all without ever revealing private metadata to third-party data silos.</p>
                 <button onclick="window.location.href='mainframe.html'" class="mt-6 w-full bg-cyan-800 py-3 text-[10px] font-bold uppercase tracking-widest hover:bg-cyan-700 transition">Ingest Biometrics</button>
             </div>
         </section>
@@ -70,13 +83,14 @@
 
     <footer class="p-16 border-t border-slate-900 bg-[#020202] mt-20">
         <div class="max-w-[1700px] mx-auto grid grid-cols-2 md:grid-cols-6 gap-12">
-            <div class="col-span-2"><div class="font-mono text-white font-black text-lg">REALAiID // BUREAU</div><p class="text-[9px] text-slate-600 mt-2 uppercase tracking-tighter">Establishing Biological Truth under Node PHL-01.</p></div>
+            <div class="col-span-2"><div class="font-mono text-white font-black text-lg">REALAiiD // BUREAU</div><p class="text-[9px] text-slate-600 mt-2 uppercase tracking-tighter">Establishing Biological Truth under Node PHL-01.</p></div>
             <div class="footer-col"><h4>System</h4><ul><li><a href="mainframe.html">Mainframe</a></li><li><a href="identity-app.html">Wallet</a></li><li><a href="api-docs.html">API Docs</a></li></ul></div>
             <div class="footer-col"><h4>Security</h4><ul><li><a href="lethal-ledger.html">Ledger</a></li><li><a href="biosign-core.html">BioSign</a></li><li><a href="forensics.html">Forensics</a></li></ul></div>
             <div class="footer-col"><h4>Identity</h4><ul><li><a href="bridge-39.html">Vault</a></li><li><a href="compliance.html">MTSA</a></li><li><a href="support.html">Support</a></li></ul></div>
             <div class="footer-col"><h4>Org</h4><ul><li><a href="partnership.html">HarborLink</a></li><li><a href="industries.html">Industries</a></li><li><a href="signin.html">Access</a></li></ul></div>
         </div>
-    </footer>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
 
     <script>
         const nameInput = document.getElementById('nameInput');
@@ -87,5 +101,53 @@
             document.getElementById('bridge-count').innerText = count;
         }
     </script>
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>

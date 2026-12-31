@@ -4,6 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>InfernoGuard™ | Bureau of Digital Identity</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="InfernoGuard™ | Bureau of Digital Identity">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/infernoguard">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="InfernoGuard™ | Bureau of Digital Identity">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&family=Inter:wght@200;400;600&display=swap');
@@ -66,7 +78,7 @@
                 <p class="text-gray-400 mb-8 leading-relaxed">InfernoGuard™ transforms the role of the firefighter. No longer just a responder, they become a mobile security node within the municipal grid. By binding their identity to their specific tactical role, the Bureau ensures that when a fire department arrives, they have the immediate, verified authority to take control of building automation systems, elevators, and local utility infrastructure.</p>
                 <div class="bg-orange-950/20 p-6 border border-orange-500/30">
                     <h4 class="text-orange-500 font-bold uppercase text-xs mb-2">Technical Note: Hardware-Bound Identity</h4>
-                    <p class="text-sm text-gray-400">InfernoGuard™ utilizes the REALAIID enclave, ensuring that the credential cannot be lifted, copied, or spoofed—even if the physical device is compromised.</p>
+                    <p class="text-sm text-gray-400">InfernoGuard™ utilizes the REALAiiD enclave, ensuring that the credential cannot be lifted, copied, or spoofed—even if the physical device is compromised.</p>
                 </div>
             </div>
         </div>
@@ -128,7 +140,56 @@
             <div><h4 class="text-white mb-4">System Comp</h4><a href="certs.html" class="block hover:text-white">Certifications</a><a href="safety.html" class="block hover:text-white">Safety</a><a href="legal.html" class="block hover:text-white">Legal Intake</a><a href="archive.html" class="block hover:text-white">Archive</a></div>
             <div><h4 class="text-white mb-4">Developers</h4><a href="api.html" class="block hover:text-white">API Gateway</a><a href="sdk.html" class="block hover:text-white">SDK Kits</a><a href="github.html" class="block hover:text-white">GitHub Repo</a><a href="docs.html" class="block hover:text-white">Tech Docs</a></div>
         </div>
-        <div class="mt-16 text-center text-gray-700">&copy; 2026 Solomon Kin LLC / REALAIID. All Rights Reserved  UEI: <strong>H8YDYLEK6283</strong> • SAM.gov Registered</h1></div>
-    </footer>
+        <div class="mt-16 text-center text-gray-700">&copy; 2026 Solomon Kin LLC / REALAiiD. All Rights Reserved  UEI: <strong>H8YDYLEK6283</strong> • SAM.gov Registered</h1></div>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>
