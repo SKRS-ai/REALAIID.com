@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RoboSign™ Industrial // Sovereign Command | REALAiID BUREAU</title>
+    <title>RoboSign™ Industrial // Sovereign Command | REALAiiD BUREAU</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="RoboSign™ Industrial // Sovereign Command | REALAiiD BUREAU">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/robosign-industrial">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RoboSign™ Industrial // Sovereign Command | REALAiiD BUREAU">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
@@ -18,7 +30,7 @@
     <!-- REUSE HEADER -->
     <header class="p-6 border-b border-white/10 bg-[#020617] sticky top-0 z-50">
         <div class="flex justify-between items-center max-w-7xl mx-auto">
-            <div class="text-2xl font-bold tracking-tighter italic">REALAiID // BUREAU</div>
+            <div class="text-2xl font-bold tracking-tighter italic">REALAiiD // BUREAU</div>
             <nav class="hidden md:flex gap-6 uppercase text-[10px] tracking-widest text-slate-400">
                 <a href="index.html">The Bureau</a>
                 <a href="product-sovereign.html">Sovereign Class</a>
@@ -57,7 +69,7 @@
 
         <!-- ECOSYSTEM CAPABILITY -->
         <section class="max-w-5xl mx-auto glass-panel p-10">
-            <h3 class="text-2xl font-serif italic mb-8 border-b border-white/10 pb-4">The REALAiID Ecosystem Wallet // Bridge Capabilities</h3>
+            <h3 class="text-2xl font-serif italic mb-8 border-b border-white/10 pb-4">The REALAiiD Ecosystem Wallet // Bridge Capabilities</h3>
             <p class="text-slate-400 text-sm mb-8 italic">When your wallet holds these bridges, your physical environment becomes programmable:</p>
             <div class="grid grid-cols-2 gap-6 text-xs uppercase tracking-widest text-slate-500">
                 <p>● [Bridge 14] Estate & Deed Title Anchoring</p>
@@ -81,6 +93,55 @@
             <div><h4 class="text-white mb-4">Ops</h4><ul class="space-y-2"><li><a href="compliance-hub.html">Compliance</a></li><li><a href="network-status.html">Status</a></li><li><a href="signin.html">Handshake</a></li></ul></div>
             <div><h4 class="text-white mb-4">Support</h4><ul class="space-y-2"><li><a href="consultation.html">Liaison</a></li><li><a href="support.html">Support</a></li></ul></div>
         </div>
-    </footer>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>

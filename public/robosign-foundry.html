@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RoboSign™ Foundry // REALAiID Bureau</title>
+    <title>RoboSign™ Foundry // REALAiiD Bureau</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="RoboSign™ Foundry // REALAiiD Bureau">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/robosign-foundry">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RoboSign™ Foundry // REALAiiD Bureau">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         :root { --mesh-blue: #0071e3; --bg-dark: #06080c; --gold: #d4af37; --border: #222b3c; }
@@ -17,7 +29,7 @@
     <!-- MASTER HEADER -->
     <header class="border-b border-gray-800 bg-black/40 sticky top-0 z-50">
         <div class="flex justify-between items-center p-4 max-w-7xl mx-auto">
-            <img src="RealAiIDlogo.png" alt="Bureau Logo" style="height: 120px;" onerror="this.src='https://placehold.co/900x330/ffffff/0b1320?text=REALAiID+BUREAU'">
+            <img src="RealAiIDlogo.png" alt="Bureau Logo" style="height: 120px;" onerror="this.src='https://placehold.co/900x330/ffffff/0b1320?text=REALAiiD+BUREAU'">
             <nav class="flex gap-6 text-[10px] font-bold uppercase tracking-widest text-slate-400">
                 <a href="index.html" class="nav-link">The Bureau</a>
                 <a href="product-vssn2.html" class="nav-link">VSSN Protocols</a>
@@ -38,7 +50,7 @@
                 <div class="glass p-6 rounded-xl">
                     <h3 class="font-bold text-gold mb-4 uppercase text-sm tracking-widest">Ecosystem Wallet Integration</h3>
                     <p class="text-sm text-slate-300">
-                        When loaded into your REALAiID Wallet, the Foundry Bridge enables:
+                        When loaded into your REALAiiD Wallet, the Foundry Bridge enables:
                         <br>• <strong>Industrial Sovereignty:</strong> Directly authorize, sign, and verify automated manufacturing logs via your biometric frequency.
                         <br>• <strong>Supply Chain Hashing:</strong> Every produced asset is cryptographically linked to your individual signature for transparent, forensic audit trails.
                         <br>• <strong>Autonomous Oversight:</strong> Manage multi-factory throughput with single-device authentication, eliminating physical tampering or credential spoofing at the industrial node level.
@@ -64,8 +76,57 @@
             <div><h5 class="text-white mb-4">RoboSign</h5><ul><li><a href="robosign-hearth.html">Hearth™</a></li><li><a href="robosign-fleet.html">Fleet™</a></li><li><a href="robosign-foundry.html">Foundry™</a></li></ul></div>
             <div><h5 class="text-white mb-4">Bureau</h5><ul><li><a href="maritime-charter-api.html">Charter API</a></li><li><a href="network-status.html">Network Status</a></li><li><a href="logistics.html">Logistics</a></li></ul></div>
         </div>
-        <div class="text-center mt-12 text-[9px] text-slate-600">© 2026 REALAiID BUREAU // PHILADELPHIA MAINFRAME // SECURE ASSET ANCHORING</div>
-    </footer>
+        <div class="text-center mt-12 text-[9px] text-slate-600">© 2026 REALAiiD BUREAU // PHILADELPHIA MAINFRAME // SECURE ASSET ANCHORING</div>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
 
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>
