@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What is REALAiID? // The Digital Human Transition</title>
+    <title>What is REALAiiD? // The Digital Human Transition</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="What is REALAiiD? // The Digital Human Transition">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/WhatisREALAiiD">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What is REALAiiD? // The Digital Human Transition">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -169,10 +181,10 @@
 <body>
 
     <nav class="nav-header">
-        <a href="index.html" class="nav-logo">REALAiID BUREAU</a>
+        <a href="index.html" class="nav-logo">REALAiiD BUREAU</a>
         <div class="nav-links">
             <a href="index.html">Digital Identity Root</a>
-            <a href="WhatisREALAiiD.html" style="color: var(--bureau-gold)">What is REALAiID?</a>
+            <a href="WhatisREALAiiD.html" style="color: var(--bureau-gold)">What is REALAiiD?</a>
             <a href="bridge-marketplace.html">The Array</a>
             <a href="forensic-terminal.html">Forensic Terminal</a>
         </div>
@@ -182,7 +194,7 @@
         <span class="hero-label" style="color: var(--bureau-gold)">// Identity Consolidation</span>
         <h2>Transition into a Digital Human</h2>
         <p class="text-xl text-slate-500 leading-relaxed">
-            Your biological likeness is the ultimate forensic key. REALAiID liquidates the weight of the physical wallet, 
+            Your biological likeness is the ultimate forensic key. REALAiiD liquidates the weight of the physical wallet, 
             allowing you to reclaim your data and exist as a verified <b>Digital Human</b>. 
             Below, interact with our high-assurance hardware profiles.
         </p>
@@ -336,7 +348,7 @@
         <div class="bridge-card">
             <span class="liquidation-tag">Liquidates: SSN Card</span>
             <h3>B-18 // SSA Tokenizer</h3>
-            <p>REALAiID projects a Zero-Knowledge proof that confirms your SSN registry match without revealing digits to third parties.</p>
+            <p>REALAiiD projects a Zero-Knowledge proof that confirms your SSN registry match without revealing digits to third parties.</p>
         </div>
         <div class="bridge-card">
             <span class="liquidation-tag">Liquidates: Written Signatures</span>
@@ -361,7 +373,7 @@
         <div class="bridge-card">
             <span class="liquidation-tag">Liquidates: Amex Card</span>
             <h3>B-23 // Amex Anchor</h3>
-            <p>Liquidates the plastic card. Directly authorizes high-limit institutional transactions through the REALAiID fiscal rail.</p>
+            <p>Liquidates the plastic card. Directly authorizes high-limit institutional transactions through the REALAiiD fiscal rail.</p>
         </div>
         <div class="bridge-card">
             <span class="liquidation-tag">Liquidates: Credit Reports</span>
@@ -441,9 +453,10 @@
     </div>
 
     <footer>
-        <p>© 2026 REALAiID BUREAU // BUREAU OF DIGITAL IDENTITY // NODE PHL-01</p>
+        <p>© 2026 REALAiiD BUREAU // BUREAU OF DIGITAL IDENTITY // NODE PHL-01</p>
         <p style="opacity:0.4; font-size: 10px; margin-top:20px;">Digital Human Protocol v21.5 // ICAO PKD ENFORCED // NO POSSESSION IDENTITY</p>
-    </footer>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
 
     <script>
         let isFlipping = false;
@@ -486,5 +499,53 @@
             setTimeout(() => { isFlipping = false; }, 800);
         }
     </script>
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>

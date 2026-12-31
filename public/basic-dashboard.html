@@ -3,7 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sovereign Onboard Station | REALAiID Provisional Dashboard</title>
+    <title>Sovereign Onboard Station | REALAiiD Provisional Dashboard</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="Sovereign Onboard Station | REALAiiD Provisional Dashboard">
+<meta property="og:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta property="og:url" content="https://realaiid.com/basic-dashboard">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sovereign Onboard Station | REALAiiD Provisional Dashboard">
+<meta name="twitter:description" content="REALAiiD — the Commonwealth of Digital Identity. Sovereign identity, Bio-Sign and RoboSign verification, by Solomon Kin LLC.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
     <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;600;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -266,10 +278,10 @@
 <body>
 
     <aside class="sidebar">
-        <div class="sidebar-logo">REALAiID</div>
+        <div class="sidebar-logo">REALAiiD</div>
         <nav>
             <div onclick="showSection('main')" class="nav-item active" id="nav-main">Status Overview</div>
-            <div onclick="showSection('wallet')" class="nav-item" id="nav-wallet">REALAiID Wallet™</div>
+            <div onclick="showSection('wallet')" class="nav-item" id="nav-wallet">REALAiiD Wallet™</div>
             <div onclick="showSection('biopay')" class="nav-item" id="nav-biopay">Bio-Pay™ Setup</div>
             <div onclick="showSection('uac')" class="nav-item" id="nav-uac">Access Control</div>
             <div onclick="showSection('support')" class="nav-item" id="nav-support">Bureau Support</div>
@@ -332,7 +344,7 @@
 
             <!-- Physical Wallet Logistics Mini -->
             <div class="station-card">
-                <div class="card-title">REALAiID Wallet™ Logistics</div>
+                <div class="card-title">REALAiiD Wallet™ Logistics</div>
                 <div class="logistics-track">
                     <div class="track-step active"><div class="step-dot"></div><div class="step-label">Order</div></div>
                     <div class="track-step active"><div class="step-dot"></div><div class="step-label">NPI Sample</div></div>
@@ -356,7 +368,7 @@
                         Bio-Pay™ Enabled
                     </h4>
                     <p style="font-size: 0.85rem; color: #fff; margin-top: 10px; line-height: 1.5; opacity: 0.9;">
-                        <strong>Double-Layer Sovereignty:</strong> Use your RealAIID as a primary payment method in Apple/Google Wallets. Bio-Pay™ uses your unique biological frequency to unlock funds directly from your bank—bypassing vulnerable card numbers entirely.
+                        <strong>Double-Layer Sovereignty:</strong> Use your REALAiiD as a primary payment method in Apple/Google Wallets. Bio-Pay™ uses your unique biological frequency to unlock funds directly from your bank—bypassing vulnerable card numbers entirely.
                     </p>
                 </div>
 
@@ -368,7 +380,7 @@
         <div id="section-wallet" class="content-section">
             <div class="station-card">
                 <div class="card-title">Hardware Anchor Management</div>
-                <h3 style="font-family:'Libre Baskerville'; margin-bottom: 20px;">REALAiID Wallet™ SA-01</h3>
+                <h3 style="font-family:'Libre Baskerville'; margin-bottom: 20px;">REALAiiD Wallet™ SA-01</h3>
                 <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 30px;">Your dedicated titanium identity device is currently being manufactured in <strong>Shenzhen (Excelsecu Facility)</strong>.</p>
                 
                 <div style="background: var(--soft-gray); padding: 30px; border-radius: 8px;">
@@ -443,5 +455,53 @@
             document.getElementById('user-display-name').innerText = userName;
         };
     </script>
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>
