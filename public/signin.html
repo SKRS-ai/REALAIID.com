@@ -20,6 +20,9 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;600;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="realaiid-config.js"></script>
+    <script src="realaiid-auth.js"></script>
     <style>
         :root {
             --bureau-blue: #001f3f;
@@ -308,16 +311,17 @@
 
         <form id="login-form">
             <div class="input-group">
-                <label>Digital Human Candidate ID</label>
-                <input type="text" placeholder="ARC-XXXX-XXXX" required>
-            </div>
-            
-            <div class="input-group">
-                <label>Password</label>
-                <input type="password" placeholder="••••••••••••" required>
+                <label>Email Address</label>
+                <input type="email" id="login-email" placeholder="name@domain.com" autocomplete="email" required>
             </div>
 
-            <button type="submit" class="btn-access">Enter Mainframe</button>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="login-password" placeholder="••••••••••••" autocomplete="current-password" required>
+            </div>
+
+            <button type="submit" class="btn-access" id="login-submit">Enter Mainframe</button>
+            <p id="auth-status" role="status" style="display:none; margin-top:16px; font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:1.5px; text-transform:uppercase; line-height:1.7;"></p>
         </form>
 
         <div class="divider">OR EXECUTE BIOSIGN™</div>
@@ -480,10 +484,47 @@
 
         function closeBioPortal() { document.getElementById('portal-overlay').style.display = 'none'; }
 
-        document.getElementById('login-form').onsubmit = (e) => {
+        /* --- PLATFORM SIGN-IN (solomon-kin-platform, Dec 31, 2026) ---
+           Replaces the local simulation that accepted any input and set
+           a fixed token. Accounts are real now: sign-in verifies against
+           the platform, and REALAID_AUTH bridges the session into the
+           legacy localStorage keys the rest of the site reads. */
+        const authStatus = document.getElementById('auth-status');
+        function showAuthStatus(text, ok) {
+            authStatus.style.display = 'block';
+            authStatus.style.color = ok ? '#15803d' : '#b91c1c';
+            authStatus.textContent = text;
+        }
+
+        /* Confirmation landing: the email link returns here with a
+           session in the URL; the client consumes it, and we say so. */
+        if (window.REALAID_AUTH && REALAID_AUTH.isConfigured()) {
+            REALAID_AUTH.getSession().then((session) => {
+                if (session) {
+                    REALAID_AUTH.bridgeSession(session);
+                    showAuthStatus('Email confirmed — session active for ' + session.user.email + '. Enter the Mainframe.', true);
+                }
+            }).catch(() => {});
+        }
+
+        document.getElementById('login-form').onsubmit = async (e) => {
             e.preventDefault();
-            localStorage.setItem('REALAiID_AUTH_TOKEN', 'DIGITAL_HUMAN_ACTIVE');
-            window.location.href = 'dashboard.html';
+            const btn = document.getElementById('login-submit');
+            const email = document.getElementById('login-email').value.trim();
+            const password = document.getElementById('login-password').value;
+            if (!window.REALAID_AUTH || !REALAID_AUTH.isConfigured()) {
+                showAuthStatus((window.REALAID_AUTH && REALAID_AUTH.configProblem()) || 'The platform could not be reached. Try again shortly.', false);
+                return;
+            }
+            btn.disabled = true;
+            showAuthStatus('Verifying credentials…', true);
+            try {
+                await REALAID_AUTH.signIn(email, password);
+                window.location.href = 'dashboard.html';
+            } catch (err) {
+                btn.disabled = false;
+                showAuthStatus(err.message, false);
+            }
         };
     </script>
 </body>

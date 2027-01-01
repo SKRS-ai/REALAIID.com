@@ -19,12 +19,15 @@
 <link rel="icon" type="image/png" href="RealAiIDlogo.png">
 
     
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.tailwindcss.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://placehold.co https://via.placeholder.com;">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.tailwindcss.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://placehold.co https://via.placeholder.com; connect-src 'self' https://vdppesvpnhoqxfjniplf.supabase.co;">
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,700;1,900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="realaiid-config.js"></script>
+    <script src="realaiid-auth.js"></script>
     
     <style>
         :root {
@@ -129,8 +132,22 @@
                         <p><strong>3. Absolute Ownership & Zero Third-Party Monetization:</strong> Under the Solomon Kin Bureau Charter, you maintain total **"Burn Rights"** over your data. <strong>The Bureau does not lease, sell, trade, or distribute your identity materials to any third-party corporate entities or network scraping operations.</strong> Your identity remains your standalone property.</p>
                         <p>By checking the biological authorization box below, you command the system to initialize the secure handshake ingest loop.</p>
                     </div>
+                    <div class="mb-8 text-left">
+                        <h3 class="text-white font-bold mb-2">Account Anchor</h3>
+                        <p class="text-slate-400 text-sm font-light mb-4">Your portfolio seats on a real platform account. We email a confirmation link to the address below — your registration activates when you confirm from your own inbox.</p>
+                        <label class="block text-sm text-slate-300 mb-4">Full Name
+                            <input type="text" id="acct-name" autocomplete="name" placeholder="Your legal name" class="block w-full mt-2 bg-slate-950 border border-slate-800 rounded px-4 py-3 text-white font-mono text-sm">
+                        </label>
+                        <label class="block text-sm text-slate-300 mb-4">Email Address
+                            <input type="email" id="acct-email" autocomplete="email" placeholder="name@domain.com" class="block w-full mt-2 bg-slate-950 border border-slate-800 rounded px-4 py-3 text-white font-mono text-sm">
+                        </label>
+                        <label class="block text-sm text-slate-300">Password
+                            <input type="password" id="acct-password" autocomplete="new-password" placeholder="At least 8 characters" class="block w-full mt-2 bg-slate-950 border border-slate-800 rounded px-4 py-3 text-white font-mono text-sm">
+                        </label>
+                        <p id="acct-status" role="status" class="hidden mt-4 font-mono text-xs uppercase tracking-widest" style="color:#f87171;"></p>
+                    </div>
                     <label class="block text-sm text-slate-300 mb-8 cursor-pointer select-none">
-                        <input type="checkbox" id="consent-check" class="form-input-checkbox mr-3"> 
+                        <input type="checkbox" id="consent-check" class="form-input-checkbox mr-3">
                         I expressly confirm, authorize, and consent to the forensic hashing, collection, and storage of my biometric parameters.
                     </label>
                     <button class="action-button" id="btn-goto-2" disabled>Proceed to Liveness Pulse</button>
@@ -167,6 +184,7 @@
                         <div class="bg-slate-950 p-6 rounded border border-slate-800 text-left font-mono text-xs text-slate-300 max-w-md mx-auto space-y-2 mb-8">
                             <div>JURISDICTION: CLASS-A FOUNDER CORE</div>
                             <div>MAINFRAME TOKEN: <span class="text-blue-400" id="token-hash-mock">GENERATING...</span></div>
+                            <div>ACCOUNT: <span class="text-blue-400" id="account-line">SEATING…</span></div>
                             <div>STATUS: MARROW-LOCKED ACCESS ACTIVE</div>
                         </div>
                         <a href="signin.html" class="hero-btn">Enter Mainframe Dashboard</a>
@@ -265,14 +283,54 @@
                 });
             };
 
-            // Stage 1 Action
-            consentCheck.addEventListener('change', () => {
-                btnGoto2.disabled = !consentCheck.checked;
+            // Stage 1 Action — platform account seating (Dec 31, 2026).
+            // The Registry Gate now creates a REAL account on the shared
+            // solomon-kin-platform at this step: sign-up fires here, the
+            // platform emails the registrant a confirmation link branded
+            // for realaiid.com (app_domain metadata), and the enrollment
+            // stages that follow run while the email is on its way.
+            const acctName = document.getElementById('acct-name');
+            const acctEmail = document.getElementById('acct-email');
+            const acctPassword = document.getElementById('acct-password');
+            const acctStatus = document.getElementById('acct-status');
+            let signupState = null;
+
+            const showAcctStatus = (text) => {
+                acctStatus.textContent = text || '';
+                acctStatus.classList.toggle('hidden', !text);
+            };
+
+            const validateStage1 = () => {
+                const ok = consentCheck.checked
+                    && acctName.value.trim().length > 1
+                    && /.+@.+\..+/.test(acctEmail.value.trim())
+                    && acctPassword.value.length >= 8;
+                btnGoto2.disabled = !ok;
+                return ok;
+            };
+            [consentCheck, acctName, acctEmail, acctPassword].forEach((el) => {
+                el.addEventListener('change', validateStage1);
+                el.addEventListener('input', validateStage1);
             });
 
-            btnGoto2.addEventListener('click', () => {
-                transitionToStage(1);
-                runLivenessHeuristics();
+            btnGoto2.addEventListener('click', async () => {
+                if (!validateStage1()) return;
+                if (!window.REALAID_AUTH || !REALAID_AUTH.isConfigured()) {
+                    showAcctStatus((window.REALAID_AUTH && REALAID_AUTH.configProblem()) || 'The platform could not be reached. Try again shortly.');
+                    return;
+                }
+                btnGoto2.disabled = true;
+                showAcctStatus('Seating your account…');
+                try {
+                    const data = await REALAID_AUTH.signUp(acctName.value.trim(), acctEmail.value.trim(), acctPassword.value);
+                    signupState = { email: acctEmail.value.trim(), needsConfirmation: !data.session };
+                    showAcctStatus('');
+                    transitionToStage(1);
+                    runLivenessHeuristics();
+                } catch (err) {
+                    btnGoto2.disabled = false;
+                    showAcctStatus(err.message);
+                }
             });
 
             // Stage 2 Runtime Loop
@@ -313,6 +371,15 @@
                 transitionToStage(3);
                 // Compute random structural hash representation
                 document.getElementById('token-hash-mock').innerText = "VSSN_" + Math.random().toString(16).substring(2, 14).toUpperCase() + "_PHL01";
+                // Report the real account state created at Stage 1.
+                const line = document.getElementById('account-line');
+                if (signupState && signupState.needsConfirmation) {
+                    line.innerText = "CONFIRMATION EMAIL SENT TO " + signupState.email.toUpperCase() + " — CONFIRM FROM YOUR INBOX TO ACTIVATE";
+                } else if (signupState) {
+                    line.innerText = "ACTIVE — " + signupState.email.toUpperCase();
+                } else {
+                    line.innerText = "NOT SEATED — RETURN TO STAGE 1";
+                }
             });
         });
     </script>
