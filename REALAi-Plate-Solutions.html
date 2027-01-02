@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REALAi Plate™ Solutions • REALAiiD Bureau</title>
+<meta name="description" content="Designed for states, manufacturers, law enforcement, and drivers who demand security, privacy, and efficiency in the age of AI and autonomous mobility.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REALAiiD">
+<meta property="og:title" content="REALAi Plate™ Solutions • The Future of Vehicle Identity • REALAiiD Bureau">
+<meta property="og:description" content="Designed for states, manufacturers, law enforcement, and drivers who demand security, privacy, and efficiency in the age of AI and autonomous mobility.">
+<meta property="og:url" content="https://realaiid.com/REALAi-Plate-Solutions">
+<link rel="canonical" href="https://realaiid.com/REALAi-Plate-Solutions">
+<meta property="og:image" content="https://realaiid.com/RealAiIDlogo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="REALAi Plate™ Solutions • The Future of Vehicle Identity • REALAiiD Bureau">
+<meta name="twitter:description" content="Designed for states, manufacturers, law enforcement, and drivers who demand security, privacy, and efficiency in the age of AI and autonomous mobility.">
+<meta name="twitter:image" content="https://realaiid.com/RealAiIDlogo.png">
+<link rel="icon" type="image/png" href="RealAiIDlogo.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        :root {
+            --mesh-cyan: #22d3ee;
+        }
+        .hero-plate {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+        }
+        .glass {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(16px);
+        }
+        .plate-glow {
+            box-shadow: 0 0 80px -15px rgb(34 211 238);
+        }
+        .float-3d {
+            animation: float 10s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(4deg); }
+        }
+        .contrast-old { background: linear-gradient(to right, #4b2e2e, #3f2a2a); }
+        .contrast-new { background: linear-gradient(to right, #1e3a8a, #0f172a); }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans">
+
+    <!-- HEADER (Consistent with front page) -->
+    <nav class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="RealAiIDlogo.png" alt="REALAiiD" class="h-14">
+                <div>
+                    <span class="text-3xl font-bold tracking-tighter text-cyan-400">REALAiiD</span>
+                    <p class="text-xs text-slate-400 -mt-1">Bureau of Digital Identity</p>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="/" class="hover:text-cyan-400 transition">Home</a>
+                
+                <div class="relative group" onclick="toggleDropdown(this)">
+                    <button class="flex items-center gap-1 hover:text-cyan-400 transition">Marketplace <span class="text-xs">▼</span></button>
+                    <div class="dropdown absolute left-0 mt-2 w-56 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl py-2 z-50 hidden">
+                        <a href="/DigitalHumanIdentity.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Digital Human Identity</a>
+                        <a href="/RoboSignEcosystem.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">RoboSign™ Ecosystem</a>
+                        <a href="/$AIIComputeEconomy.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">$AII Compute Economy</a>
+                        <a href="/Energy&Infrastructure.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Energy & Infrastructure</a>
+                        <a href="/public-safety-market.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Public Safety</a>
+                    </div>
+                </div>
+
+                <div class="relative group" onclick="toggleDropdown(this)">
+                    <button class="flex items-center gap-1 hover:text-cyan-400 transition">Solutions <span class="text-xs">▼</span></button>
+                    <div class="dropdown absolute left-0 mt-2 w-56 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl py-2 z-50 hidden">
+                        <a href="/Maritime&HarborLink.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Maritime & HarborLink</a>
+                        <a href="/EducationSchoolSecure.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Education</a>
+                        <a href="/Travel&Embarkation.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Travel & Embarkation</a>
+                        <a href="/Governance&Civic.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Governance & Civic</a>
+                        <a href="/Robotics&Autonomous.html" class="block px-4 py-2 hover:bg-slate-800 text-white text-xs">Robotics & Autonomous</a>
+                    </div>
+                </div>
+
+                <a href="/$AIIComputeEconomy.html" class="hover:text-cyan-400 transition">$AII Economy</a>
+                <a href="/for-grantors.html" class="text-amber-400 font-semibold hover:text-amber-300 transition">For Grantors</a>
+                <a href="/compliance-hub1.html" class="hover:text-cyan-400 transition">Compliance</a>
+                <a href="/resources1.html" class="hover:text-cyan-400 transition">Resources</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="/signin1.html" class="bg-cyan-500 hover:bg-cyan-400 px-6 py-3 rounded-full text-sm font-semibold transition">Initialize Handshake</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-plate py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(at_center,#22d3ee_0%,transparent_70%)] opacity-20"></div>
+        <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+            <div class="inline-flex items-center gap-3 bg-slate-900/70 backdrop-blur-md px-6 py-2 rounded-full border border-cyan-400/30 mb-8">
+                <span class="text-cyan-400 font-mono tracking-widest text-sm">B-30 AUTO ANCHOR • REALAi PLATE™</span>
+            </div>
+            <h1 class="text-6xl md:text-7xl font-bold tracking-tighter mb-6 bg-gradient-to-r from-white via-cyan-300 to-cyan-400 bg-clip-text text-transparent">
+                REALAi Plate™ Solutions
+            </h1>
+            <p class="text-3xl md:text-4xl text-cyan-300 font-light tracking-tight mb-8 max-w-4xl mx-auto">
+                Replacing a 100-year-old system with sovereign, privacy-first vehicle identity
+            </p>
+            <p class="text-xl text-slate-300 max-w-2xl mx-auto">
+                Designed for states, manufacturers, law enforcement, and drivers who demand security, privacy, and efficiency in the age of AI and autonomous mobility.
+            </p>
+        </div>
+    </section>
+
+    <!-- THE PROBLEM -->
+    <section class="py-24 bg-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">The License Plate Problem</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="contrast-old p-10 rounded-3xl">
+                    <h3 class="text-3xl font-semibold mb-6 text-red-400">Traditional License Plates (1920s Design)</h3>
+                    <ul class="space-y-4 text-slate-300">
+                        <li class="flex gap-3"><span class="text-red-400">•</span> Easily cloned, stolen, or covered</li>
+                        <li class="flex gap-3"><span class="text-red-400">•</span> Static public numbers expose owner privacy</li>
+                        <li class="flex gap-3"><span class="text-red-400">•</span> No real-time verification or biometric binding</li>
+                        <li class="flex gap-3"><span class="text-red-400">•</span> High fraud, stalking, and impersonation risk</li>
+                        <li class="flex gap-3"><span class="text-red-400">•</span> Inefficient for modern automated enforcement</li>
+                    </ul>
+                </div>
+                <div class="contrast-new p-10 rounded-3xl">
+                    <h3 class="text-3xl font-semibold mb-6 text-emerald-400">REALAi Plate™ — Sovereign Solution</h3>
+                    <ul class="space-y-4 text-slate-300">
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Daily rotating E-Ink public code</li>
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Bio-Sign™ dual-lock privacy protection</li>
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Immutable forensic location & status ledger</li>
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Instant sovereign verification for authorities</li>
+                        <li class="flex gap-3"><span class="text-emerald-400">•</span> Seamless integration with autonomous systems</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY THIS IS NEEDED -->
+    <section class="py-24 bg-slate-950">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Why States & Manufacturers Need REALAi Plate™ Now</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="glass p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-6 text-cyan-400">For States & DMVs</h3>
+                    <p class="text-slate-300">Dramatically reduce fraud, cloning, and administrative costs. Enable real-time compliance, automated tolling, and forensic investigation capabilities.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-6 text-cyan-400">For Car Manufacturers</h3>
+                    <p class="text-slate-300">Embed sovereign identity directly into vehicles at production. Future-proof for autonomous fleets, connected car ecosystems, and $AII compute integration.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-6 text-cyan-400">For Society</h3>
+                    <p class="text-slate-300">Restore privacy while increasing public safety. End license plate stalking, reduce hit-and-run evasion, and create a transparent yet protected mobility layer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRIDGE CAPABILITIES -->
+    <section class="py-24 bg-slate-900">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">What You Can Do When Bridges Are Loaded</h2>
+            <div class="prose prose-invert max-w-none text-slate-300">
+                <ul class="space-y-6 text-lg">
+                    <li><strong>B-30 Auto Anchor</strong> — Vehicle becomes a sovereign node. REALAi Plate™ activates as the official digital identity layer.</li>
+                    <li><strong>Bio-Sign™ (B-19)</strong> — Only the registered Bio-Sign™ owner (or authorized drivers) can unlock full vehicle data.</li>
+                    <li><strong>$AII Economy (B-31)</strong> — Earn compute credits through verified driving, energy harvesting, and compliance data contribution.</li>
+                    <li><strong>Public Safety & Civic Bridges</strong> — Instant, forensically verifiable credentials for law enforcement interactions.</li>
+                    <li><strong>Maritime / Logistics Bridges</strong> — Unified identity across land and sea assets for commercial fleets.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 bg-gradient-to-b from-slate-900 to-slate-950">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-5xl font-bold mb-6">The Future of Mobility Starts Here</h2>
+            <p class="text-xl text-slate-400 mb-12">For forward-thinking states and visionary manufacturers.</p>
+            <div class="flex gap-6 justify-center">
+                <a href="/marketplace1.html" class="bg-cyan-500 hover:bg-cyan-400 text-slate-900 px-12 py-6 rounded-3xl font-semibold text-xl">Deploy REALAi Plate™</a>
+                <a href="/realai-plate-gov-manufacturers.html" class="border-2 border-cyan-400 text-cyan-400 px-12 py-6 rounded-3xl font-semibold text-xl hover:bg-cyan-400/10">For Governments & Manufacturers</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RICH FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-800 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-5 gap-10 text-sm">
+            <div>
+                <div class="flex items-center gap-4 mb-6">
+                    <img src="RealAiIDlogo.png" alt="REALAiiD" class="h-20" loading="lazy">
+                </div>
+                <p class="text-slate-400">Bureau of Digital Identity<br>Solomon Kin LLC • Node PHL-01</p>
+                <p class="text-xs text-slate-500 mt-4">UEI: H8YDYLEK6283 • SAM.gov Registered</p>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-4 text-slate-300">Platform</h4>
+                <a href="/marketplace1.html" class="block py-1.5 text-slate-400 hover:text-white">Marketplace</a>
+                <a href="/$AIIComputeEconomy.html" class="block py-1.5 text-slate-400 hover:text-white">$AII Economy</a>
+                <a href="/technology.html" class="block py-1.5 text-slate-400 hover:text-white">Technology</a>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-4 text-slate-300">Solutions</h4>
+                <a href="/Maritime&HarborLink.html" class="block py-1.5 text-slate-400 hover:text-white">Maritime & VesselSign™</a>
+                <a href="/Energy&Infrastructure.html" class="block py-1.5 text-slate-400 hover:text-white">Energy & Infrastructure</a>
+                <a href="/Robotics&Autonomous.html" class="block py-1.5 text-slate-400 hover:text-white">Robotics</a>
+                <a href="/public-safety-market.html" class="block py-1.5 text-slate-400 hover:text-white">Public Safety</a>
+                <a href="/REALAi-Plate-Solutions.html" class="block py-1.5 text-slate-400 hover:text-white">REALAi Plate™</a>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-4 text-slate-300">Products</h4>
+                <a href="/DigitalHumanIdentity.html" class="block py-1.5 text-slate-400 hover:text-white">Digital Human</a>
+                <a href="/RoboSignEcosystem.html" class="block py-1.5 text-slate-400 hover:text-white">RoboSign™</a>
+                <a href="/biosign-core.html" class="block py-1.5 text-slate-400 hover:text-white">Bio-Sign™</a>
+            </div>
+
+            <div>
+                <h4 class="font-semibold mb-4 text-slate-300">Bureau</h4>
+                <a href="/for-grantors.html" class="block py-1.5 text-slate-400 hover:text-white">For Grantors</a>
+                <a href="/compliance-hub1.html" class="block py-1.5 text-slate-400 hover:text-white">Compliance</a>
+                <a href="/resources1.html" class="block py-1.5 text-slate-400 hover:text-white">Resources</a>
+                <a href="/careers.html" class="block py-1.5 text-slate-400 hover:text-white">Careers</a>
+                <a href="/signin1.html" class="block py-1.5 text-slate-400 hover:text-white">Initialize Handshake</a>
+            </div>
+        </div>
+
+        <div class="text-center text-xs text-slate-500 mt-16 border-t border-slate-800 pt-8">
+            © 2026 Solomon Kin LLC • REALAiiD Bureau • All Rights Reserved • UEI: H8YDYLEK6283
+        </div>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://aiipvb.com">aiipvb.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
+</footer>
+
+    <script>
+        function toggleDropdown(el) {
+            const dropdown = el.querySelector('.dropdown');
+            if (dropdown) dropdown.classList.toggle('hidden');
+        }
+    </script>
+
+<!-- REALAiiD-MOBILE-V1 -->
+<style>
+.raid-burger{display:none}
+.raid-mnav{display:none}
+@media (max-width:900px){
+ .raid-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#0b1320;color:#fff;border:1px solid #3b82f6;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .raid-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #0b1320;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .raid-mnav.open{display:flex}
+ .raid-mnav a{display:block;padding:14px 22px;color:#0b1320;text-decoration:none;font-family:Inter,system-ui,sans-serif;font-size:.85rem;font-weight:600;letter-spacing:.4px;border-top:1px solid #e5e7eb}
+ .raid-mnav a:first-child{border-top:none}
+ nav.raid-on>a,nav.raid-on>ul,nav.raid-on>div{display:none!important}
+}
+</style>
+<script>
+(function(){
+  function build(){
+    var nav=document.querySelector('header nav')||document.querySelector('nav');
+    if(!nav)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&h&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var host=nav.parentElement; if(!host)return;
+    var panel=document.createElement('div');
+    panel.className='raid-mnav'; panel.id='raidMnav';
+    links.forEach(function(l){var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);});
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='raid-burger';
+    btn.setAttribute('aria-label','Open menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    nav.classList.add('raid-on');
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
+
+<!--SK-NETWORK-BAND-V5-->
+<aside class="sknb" aria-label="The Solomon Kin Network"><span class="sknb-adlabel">Advertisement</span>
+<style>.sknb{margin:0;padding:28px 16px 32px;border-top:1px solid rgba(140,140,140,.35);text-align:center;font-family:inherit;box-sizing:border-box}.sknb *{box-sizing:border-box}.sknb-title{font-size:12px;letter-spacing:.30em;text-transform:uppercase;font-weight:600;opacity:.72;margin:0 0 6px}.sknb-sub{font-size:12.5px;opacity:.62;margin:0 0 18px}.sknb-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 12px;max-width:1120px;margin:0 auto}.sknb-tile{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:inherit;width:106px}.sknb-chip{display:flex;align-items:center;justify-content:center;width:98px;height:58px;background:#ffffff;border:1px solid rgba(120,120,120,.35);border-radius:10px;padding:7px;transition:transform .15s ease,box-shadow .15s ease}.sknb-tile:hover .sknb-chip,.sknb-tile:focus .sknb-chip{transform:translateY(-2px);box-shadow:0 5px 16px rgba(0,0,0,.20)}.sknb-chip img{max-width:100%;max-height:100%;object-fit:contain;display:block}.sknb-word{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:12.5px;line-height:1.3;text-align:center;padding:0 2px}.sknb-name{font-size:10.5px;letter-spacing:.03em;line-height:1.35;opacity:.85;text-align:center}.sknb-sig{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 4px}.sknb-sig-rule{display:block;width:52px;height:2px;background:linear-gradient(90deg,transparent,#c9a227);border-radius:2px}.sknb-sig-rule:last-child{background:linear-gradient(90deg,#c9a227,transparent)}.sknb-signame{font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;letter-spacing:.05em;margin:0;line-height:1.25}.sknb-ky{position:relative;max-width:760px;margin:22px auto 0;padding:18px 18px 20px;border:1px solid rgba(201,162,39,.55);border-radius:12px;background:rgba(201,162,39,.06);text-align:center}.sknb-ky-ad{position:absolute;top:-8px;right:14px;background:#111;color:#f2c230;font-size:9px;letter-spacing:.28em;text-transform:uppercase;padding:2px 8px;border-radius:8px;font-family:Arial,Helvetica,sans-serif}.sknb-ky-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}.sknb-ky-chip{display:flex;align-items:center;justify-content:center;width:40px;height:40px;background:#000;border:1px solid rgba(201,162,39,.7);border-radius:9px;padding:4px}.sknb-ky-chip img{max-width:100%;max-height:100%;display:block}.sknb-ky-powered{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}.sknb-ky-powered strong{font-family:Georgia,'Times New Roman',serif;font-size:16px;letter-spacing:.02em;text-transform:none;opacity:1;color:inherit}.sknb-ky-line{font-family:Georgia,'Times New Roman',serif;font-size:17px;font-style:italic;margin:12px 0 14px}.sknb-ky-ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.sknb-ky-btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none;font-size:13.5px;font-weight:700;letter-spacing:.02em;line-height:1.3;transition:transform .15s ease,box-shadow .15s ease}.sknb-ky-btn:hover,.sknb-ky-btn:focus{transform:translateY(-2px);box-shadow:0 5px 16px rgba(0,0,0,.22)}.sknb-ky-btn-solid{background:#f2c230;color:#111;border:1px solid #f2c230}.sknb-ky-btn-line{background:transparent;color:inherit;border:1px solid #c9a227}@media (max-width:560px){.sknb-signame{font-size:18px}.sknb-sig-rule{width:30px}.sknb-ky-btn{width:100%;max-width:340px}}.sknb{position:relative;margin:30px auto 38px;width:calc(100% - 32px);max-width:1180px;border:1px solid rgba(140,140,140,.45);border-radius:14px;background:rgba(127,127,127,.055);padding:32px 18px 36px}.sknb-adlabel{position:absolute;top:-9px;left:20px;background:#111;color:#f2c230;font-size:9.5px;letter-spacing:.30em;text-transform:uppercase;padding:3px 10px;border-radius:9px;font-family:Arial,Helvetica,sans-serif;font-weight:700}/* V4 logo legibility (Neo, Dec 31 2026) */.sknb-tile--tall .sknb-chip{height:94px;padding:6px}.sknb-tile--dark .sknb-chip{background:#062a44;border-color:rgba(6,42,68,.55)}.sknb-tile--wide{width:158px}.sknb-tile--wide .sknb-chip{width:150px;background:#0a0f1e;border-color:rgba(10,15,30,.55);padding:0;overflow:hidden}.sknb-tile--wide .sknb-chip img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center}/* V5 tile standard (Neo, Dec 31 2026): logo only, no chip; contrast per ground */.sknb-chip{background:transparent;border:none;border-radius:0;padding:0;box-shadow:none}.sknb-tile:hover .sknb-chip,.sknb-tile:focus .sknb-chip{transform:translateY(-2px);box-shadow:none}.sknb-tile--tall .sknb-chip{height:94px;padding:0}.sknb-tile--dark .sknb-chip{background:transparent;border-color:transparent}.sknb-tile--wide .sknb-chip{width:150px;background:transparent;border-color:transparent;padding:0;overflow:hidden}/* realaiid band ground (Neo, Jan 1 2027): band carries its own deep-navy ground and light text so its colors read correctly on every page background */.sknb{background:#0b1120;color:#ece9df}/* V7 uniform tile standard (Neo, Jan 1 2027): ONE box for every band logo - same size, contain-fit, centered */.sknb-tile,.sknb-tile--tall,.sknb-tile--wide{width:128px}.sknb-chip,.sknb-tile--tall .sknb-chip,.sknb-tile--wide .sknb-chip{width:120px;height:76px;padding:6px}.sknb-chip img,.sknb-tile--wide .sknb-chip img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center}.sknb-ky-chip img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center}
+/* V8 completeness + legibility (Neo, Jan 1 2027): missing network tiles added; HarborLink/Cast/KinRealm ink boosted to match neighbor visual weight */.sknb-tile--boost-hl .sknb-chip,.sknb-tile--boost-cast .sknb-chip,.sknb-tile--boost-kr .sknb-chip{overflow:visible}.sknb-tile--boost-hl .sknb-chip img{transform:scale(1.30)}.sknb-tile--boost-cast .sknb-chip img{transform:scale(1.20)}.sknb-tile--boost-kr .sknb-chip img{transform:scale(1.15)}</style>
+<div class="sknb-sig"><span class="sknb-sig-rule"></span><p class="sknb-signame">The Solomon Kin Network</p><span class="sknb-sig-rule"></span></div>
+<p class="sknb-sub">One family of brands — visit our sister companies.</p>
+<div class="sknb-row"><a class="sknb-tile" href="https://www.solomonkinllc.com/" aria-label="Solomon Kin LLC"><span class="sknb-chip"><img src="assets/llc-seal-light.png" alt="Solomon Kin LLC logo" loading="lazy"></span><span class="sknb-name">Solomon Kin LLC</span></a><a class="sknb-tile" href="https://solomonkinconstruction.com/" aria-label="Solomon Kin Construction"><span class="sknb-chip"><img src="assets/construction-logo.svg" alt="Solomon Kin Construction logo" loading="lazy"></span><span class="sknb-name">Solomon Kin Construction</span></a><a class="sknb-tile sknb-tile--tall sknb-tile--boost-hl" href="https://harborlinkpartners.com/" aria-label="HarborLink Partners"><span class="sknb-chip"><img src="assets/harborlink-logo.png" alt="HarborLink Partners logo" loading="lazy"></span><span class="sknb-name">HarborLink Partners</span></a><a class="sknb-tile sknb-tile--tall" href="https://cdarsecurity.com/" aria-label="CDAR Temple Security Patrol"><span class="sknb-chip"><img src="assets/cdar-logo.png" alt="CDAR Temple Security Patrol logo" loading="lazy"></span><span class="sknb-name">CDAR Temple Security Patrol</span></a><a class="sknb-tile" href="https://realaimachines.com/" aria-label="REALAi Machines"><span class="sknb-chip"><img src="assets/aim-logo.png" alt="REALAi Machines logo" loading="lazy"></span><span class="sknb-name">REALAi Machines</span></a><a class="sknb-tile" href="https://realaiterravc.com/" aria-label="REALAi Terra"><span class="sknb-chip"><img src="assets/terra-logo.svg" alt="REALAi Terra logo" loading="lazy"></span><span class="sknb-name">REALAi Terra</span></a><a class="sknb-tile" href="https://aiipvb.com/" aria-label="AI-IPVB"><span class="sknb-chip"><img src="assets/aiipvb-logo.svg" alt="AI-IPVB logo" loading="lazy"></span><span class="sknb-name">AI-IPVB</span></a><a class="sknb-tile sknb-tile--wide sknb-tile--boost-cast" href="http://castaistars.com/" aria-label="Cast AI Stars"><span class="sknb-chip"><img src="assets/cast-logo-light-trim.png" alt="Cast AI Stars logo" loading="lazy"></span><span class="sknb-name">Cast AI Stars</span></a><a class="sknb-tile sknb-tile--boost-kr" href="https://kinrealmpictures.com/" aria-label="KinRealm Pictures"><span class="sknb-chip"><img src="assets/kinrealm-logo.svg" alt="KinRealm Pictures logo" loading="lazy"></span><span class="sknb-name">KinRealm Pictures</span></a><a class="sknb-tile" href="https://kinyellow.com/" aria-label="Kin Yellow"><span class="sknb-chip"><img src="assets/kinyellow-logo.svg" alt="Kin Yellow logo" loading="lazy"></span><span class="sknb-name">Kin Yellow</span></a><a class="sknb-tile sknb-tile--tall" href="https://gcjcoffee.com/" aria-label="Global Citizen Joe"><span class="sknb-chip"><img src="assets/gcj-logo.png" alt="Global Citizen Joe logo" loading="lazy"></span><span class="sknb-name">Global Citizen Joe</span></a><a class="sknb-tile sknb-tile--tall" href="https://tbblusa.org/" aria-label="Thin Black &amp; Brown Lines USA"><span class="sknb-chip"><img src="assets/tbbl-logo.png" alt="Thin Black &amp; Brown Lines USA logo" loading="lazy"></span><span class="sknb-name">Thin Black &amp; Brown Lines USA</span></a><a class="sknb-tile sknb-tile--tall" href="https://ibingodtrade.com/" aria-label="IBinGodTrade"><span class="sknb-chip"><img src="assets/ibingodtrade-logo.svg" alt="IBinGodTrade logo" loading="lazy"></span><span class="sknb-name">IBinGodTrade</span></a><a class="sknb-tile sknb-tile--tall" href="https://vexillaaits.com/" aria-label="Vexilla"><span class="sknb-chip"><img src="assets/vexilla-logo.svg" alt="Vexilla logo" loading="lazy"></span><span class="sknb-name">Vexilla</span></a><a class="sknb-tile sknb-tile--tall" href="https://kinidindex.com/" aria-label="KinIDIndex"><span class="sknb-chip"><img src="assets/kinidindex-logo.svg" alt="KinIDIndex logo" loading="lazy"></span><span class="sknb-name">KinIDIndex</span></a><a class="sknb-tile sknb-tile--tall" href="https://kinidindex.online/" aria-label="MedPass"><span class="sknb-chip"><img src="assets/medpass-logo.svg" alt="MedPass logo" loading="lazy"></span><span class="sknb-name">MedPass</span></a><a class="sknb-tile sknb-tile--tall" href="https://myaikin.com/" aria-label="MyAiKin"><span class="sknb-chip"><img src="assets/myaikin-logo.svg" alt="MyAiKin logo" loading="lazy"></span><span class="sknb-name">MyAiKin</span></a><a class="sknb-tile sknb-tile--tall" href="https://yourrealaiid.me/" aria-label="YourREALAiiD"><span class="sknb-chip"><img src="assets/yourrealaiid-logo.svg" alt="YourREALAiiD logo" loading="lazy"></span><span class="sknb-name">YourREALAiiD</span></a><a class="sknb-tile sknb-tile--tall" href="https://nmmmb.com/" aria-label="NMMMB"><span class="sknb-chip"><img src="assets/nmmmb-logo.svg" alt="NMMMB logo" loading="lazy"></span><span class="sknb-name">NMMMB</span></a></div>
+<div class="sknb-ky"><a class="sknb-ky-brand" href="https://kinyellow.com/" aria-label="Kin Yellow"><span class="sknb-ky-chip"><img src="assets/kinyellow-logo.svg" alt="Kin Yellow logo" loading="lazy"></span><span class="sknb-ky-powered">Powered by <strong>Kin Yellow</strong></span></a><p class="sknb-ky-line">Interested in advertising with Kin Yellow?</p><div class="sknb-ky-ctas"><a class="sknb-ky-btn sknb-ky-btn-solid" href="https://kinyellow.com/kinos-intake?type=registry">Register your business with Kin Yellow</a><a class="sknb-ky-btn sknb-ky-btn-line" href="https://kinyellow.com/advertise">Advertise with Kin Yellow</a></div></div>
+</aside>
+<!--/SK-NETWORK-BAND-->
+</body>
+</html>
